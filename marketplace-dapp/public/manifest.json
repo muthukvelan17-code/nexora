@@ -1,0 +1,40 @@
+{
+  "id": "/",
+  "short_name": "NEXORA",
+  "name": "NEXORA – Decentralized Marketplace",
+  "description": "Blockchain-based buyer-seller marketplace platform powered by Ethereum",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+
+  "screenshots": [
+    {
+      "src": "/screenshots/desktop.png",
+      "sizes": "1554x804",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "/screenshots/mobile.png",
+      "sizes": "391x804",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ]
+}
